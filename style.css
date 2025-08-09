@@ -1,0 +1,318 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+.container{
+    max-width: 1440px;
+    margin:0% auto;
+}
+
+.section1{
+    width: 1920px;
+    height: 875px;
+    background-image: url(./1.png);
+    margin: 0% auto;
+    margin-top: 30px;
+    
+}
+
+ul a{
+    font-family: Open Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 12px;
+line-height: 160%;
+letter-spacing: 0%;
+text-transform: uppercase;
+color: white;
+
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+}
+
+a:hover{
+    color: #F57520;
+}
+
+ul{
+    display: flex;
+    gap: 32px;
+}
+
+.card{
+    display: flex;
+    gap: 24px;
+}
+
+.img1{
+    padding-left: 66px;
+}
+
+.card2 h1{
+    font-family: Open Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 96px;
+line-height: 123%;
+letter-spacing: 2%;
+color: white;
+}
+
+.card2 p{
+    font-family: Open Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 1%;
+color: white;
+padding: 48px 0px;
+
+}
+
+.btn{
+    font-family: Open Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+line-height: 123%;
+letter-spacing: 0%;
+text-align: right;
+color: white;
+background-color: #F57520;
+padding: 16px 45px;
+border-radius: 10px;
+
+}
+
+.card2{
+    width: 679px;
+    height: 454px;
+    margin-left: 250px;
+    margin-top: 100px;
+}
+
+h2{
+    font-family: Open Sans;
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 64px;
+line-height: 123%;
+letter-spacing: 5%;
+text-align: center;
+color: black;
+padding-top: 60px;
+
+}
+
+.section2{
+    background-color: gray;
+    width: 1920px;
+    height: 1358px;
+    margin: 0% auto;
+
+}
+
+.box{
+    width: 400px;
+    height: 462px;
+    border-radius: 10px;
+    background-color: black;
+}
+
+.card3{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px 40px;
+    padding-top: 170px;
+    padding-left: 30px;
+}
+
+.box h4{
+    font-family: Open Sans;
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 16px;
+line-height: 160%;
+letter-spacing: 0%;
+padding: 24px 27px;
+color: white;
+
+}
+
+.box p{
+    font-family: Open Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 1%;
+padding: 20px 27px;
+color: white;
+
+}
+
+.box:hover{
+    background-color: #F57520;
+}
+
+.section3{
+    width: 1920px;
+    height: 636px;
+    background-image: url(./image\ 86.png);
+    background-size: cover;
+    margin: 0% auto;
+}
+
+h3{
+    font-family: Open Sans;
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 40px;
+line-height: 123%;
+letter-spacing: 5%;
+color: white;
+width: 620px;
+height: 98px;
+padding-top: 103px;
+}
+
+input{
+    width: 302px;
+    height: 46px;
+    border-radius: 10px;
+    border: none;
+}
+
+::placeholder{
+     font-family: Open Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 160%;
+letter-spacing: 0%;
+color: #B3B3B3;
+padding: 10px 16px;
+}
+
+
+
+.input7{
+    width: 658px;
+    height: 40px;
+    margin-left: 240px;
+
+}
+
+textarea{
+    margin-top: 20px;
+    width: 610px;
+    height: 154px;
+    border: none;
+    font-family: Open Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 160%;
+letter-spacing: 0%;
+
+padding: 10px 16px;
+
+}
+
+.btn2{
+    font-family: Open Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+line-height: 123%;
+letter-spacing: 0%;
+text-align: right;
+color: #F57520;
+padding: 16px 246px;
+background-color: white;
+border: none;
+margin-top: 25px;
+
+}
+
+.section4{
+    margin: 0% auto;
+    padding-left: 950px;
+}
+
+footer{
+    width: 1920px;
+    height: 370px;
+    background-color: black;
+    margin: 0% auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.xc a{
+    font-family: Open Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 160%;
+letter-spacing: 1%;
+color: white;
+}
+
+.xc p{
+    font-family: Open Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 160%;
+letter-spacing: 0%;
+color: #FFFFFF;
+padding-top: 32px;
+
+}
+
+footer ul{
+    margin-top: 73px;
+}
+
+footer a{
+    font-family: Open Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 160%;
+letter-spacing: 1%;
+color: white;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
